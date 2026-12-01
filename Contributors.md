@@ -1,4 +1,4 @@
--[Kushal](https://github.com/kushal0792) - learin something new daily!
+-[Kushal](https://github.com/kushal0792) - learning something new daily!
 
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
